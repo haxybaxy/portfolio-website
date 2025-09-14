@@ -1,10 +1,9 @@
+import MainWindow from "@/components/MainWindow";
 
 export default function Home() {
   return (
-    <div className="">
-      <main>
-
-      </main>
+    <div className="h-screen w-screen flex items-center justify-center">
+        <MainWindow />
     </div>
   );
 }

@@ -3,8 +3,7 @@ import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
 const JetBrains= JetBrains_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  variable: "--font-jetbrains",
 });
 
 export const metadata: Metadata = {
@@ -20,7 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${JetBrains.variable} $ antialiased`}
+        className={`${JetBrains.variable}`}
       >
         {children}
       </body>
